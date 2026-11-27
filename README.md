@@ -4,7 +4,7 @@ A curated list of **real-time AI interview copilots**: apps that listen to a liv
 
 Prices are from each product's public pricing page and change often. Last checked: **November 2026**. PRs welcome.
 
-> Disclosure: this list is maintained by the team behind [Calmly](https://calmly-site.pages.dev). We list competitors fairly and link to their own sites.
+> Disclosure: this list is maintained by the team behind [Calmly](https://www.calmly.website). We list competitors fairly and link to their own sites.
 
 ## Contents
 
@@ -32,7 +32,7 @@ Free to use. You bring your own AI key (or a local model) and handle setup.
 
 | App | Price (Nov 2026) | Model | Hidden from screen share | Platforms |
 |---|---|---|---|---|
-| [Calmly](https://calmly-site.pages.dev) | $9 / 1 h, $24 / 3 h, $49 / 8 h (₹399 / ₹900 / ₹1,999 in India) | Pay once, never expires | Yes, every plan | macOS |
+| [Calmly](https://www.calmly.website) | $9 / 1 h, $24 / 3 h, $49 / 8 h (₹399 / ₹900 / ₹1,999 in India) | Pay once, never expires | Yes, every plan | macOS |
 | [Parakeet AI](https://www.parakeet-ai.com) | ~$38 per credit (1 h); $149.90/mo unlimited | Credits or subscription | Yes (desktop app) | Windows, Mac, browser |
 | [Cluely](https://cluely.com) | Free tier; $19.99/mo; $149.99/mo for Pro + Undetectability | Subscription | Only on the $149.99 tier | Mac, Windows |
 | [Final Round AI](https://www.finalroundai.com) | $150/mo, or ~$25/mo billed yearly | Subscription | Varies | Web, desktop |
@@ -44,10 +44,10 @@ Free to use. You bring your own AI key (or a local model) and handle setup.
 
 ## Comparisons and guides
 
-- [Best Parakeet AI & Cluely alternatives](https://calmly-site.pages.dev/best-parakeet-ai-and-cluely-alternatives/)
-- [Every AI interview assistant by real cost](https://calmly-site.pages.dev/best-ai-interview-assistant/)
-- [Open-source Cluely alternatives explained](https://calmly-site.pages.dev/open-source-cluely-alternative/)
-- [Cluely alternative under ₹1000 (India)](https://calmly-site.pages.dev/cluely-alternative-india/)
+- [Best Parakeet AI & Cluely alternatives](https://www.calmly.website/best-parakeet-ai-and-cluely-alternatives/)
+- [Every AI interview assistant by real cost](https://www.calmly.website/best-ai-interview-assistant/)
+- [Open-source Cluely alternatives explained](https://www.calmly.website/open-source-cluely-alternative/)
+- [Cluely alternative under ₹1000 (India)](https://www.calmly.website/cluely-alternative-india/)
 
 ## Choosing one
 
