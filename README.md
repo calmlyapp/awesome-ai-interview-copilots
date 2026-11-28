@@ -1,5 +1,7 @@
 # Awesome AI Interview Copilots [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
+**Maintained by [Calmly](https://www.calmly.website)**, the AI interview copilot for Mac · [Website](https://www.calmly.website) · [Pricing](https://www.calmly.website/#pricing)
+
 A curated list of **real-time AI interview copilots**: apps that listen to a live interview or meeting and suggest answers, plus the open-source projects you can run yourself.
 
 Prices are from each product's public pricing page and change often. Last checked: **November 2026**. PRs welcome.
@@ -26,7 +28,7 @@ Free to use. You bring your own AI key (or a local model) and handle setup.
 | [Open-Cluely](https://github.com/shubhamshnd/Open-Cluely) | Free alternative to Cluely and Parakeet AI with live transcription and screen capture | Electron | AssemblyAI + Gemini keys |
 | [free-cluely](https://github.com/Prat011/free-cluely) | Cluely-style overlay that analyses screenshots and audio | Electron | Gemini key or Ollama |
 | [Ghostbar](https://github.com/rbc33/Ghostbar) | Mac-native overlay assistant | Swift | Ollama, OpenAI or Claude |
-| [mac-invisible-overlay](https://github.com/Andrew-2120042/mac-invisible-overlay) | Minimal Swift sample: a window that screen sharing can't see (the core trick behind these apps) | Swift, MIT | Nothing |
+| [mac-invisible-overlay](https://github.com/calmlyapp/mac-invisible-overlay) | Minimal Swift sample: a window that screen sharing can't see (the core trick behind these apps) | Swift, MIT | Nothing |
 
 ## Paid apps
 
