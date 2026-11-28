@@ -28,6 +28,7 @@ Free to use. You bring your own AI key (or a local model) and handle setup.
 | [Open-Cluely](https://github.com/shubhamshnd/Open-Cluely) | Free alternative to Cluely and Parakeet AI with live transcription and screen capture | Electron | AssemblyAI + Gemini keys |
 | [free-cluely](https://github.com/Prat011/free-cluely) | Cluely-style overlay that analyses screenshots and audio | Electron | Gemini key or Ollama |
 | [Ghostbar](https://github.com/rbc33/Ghostbar) | Mac-native overlay assistant | Swift | Ollama, OpenAI or Claude |
+| [ai-interview-copilot](https://github.com/calmlyapp/ai-interview-copilot) | Open-source Calmly for Mac: listens, answers when the question ends, invisible on screen share. Per-competitor guides: [Cluely](https://github.com/calmlyapp/cluely-alternative), [Parakeet AI](https://github.com/calmlyapp/parakeet-ai-alternative), [Final Round AI](https://github.com/calmlyapp/final-round-ai-alternative) | Swift, MIT | Nothing (10 free min, then Calmly hours) |
 | [mac-invisible-overlay](https://github.com/calmlyapp/mac-invisible-overlay) | Minimal Swift sample: a window that screen sharing can't see (the core trick behind these apps) | Swift, MIT | Nothing |
 
 ## Paid apps
