@@ -39,6 +39,7 @@ Free to use. You bring your own AI key (or a local model) and handle setup.
 | [Parakeet AI](https://www.parakeet-ai.com) | ~$38 per credit (1 h); $149.90/mo unlimited | Credits or subscription | Yes (desktop app) | Windows, Mac, browser |
 | [Cluely](https://cluely.com) | Free tier; $19.99/mo; $149.99/mo for Pro + Undetectability | Subscription | Only on the $149.99 tier | Mac, Windows |
 | [Final Round AI](https://www.finalroundai.com) | $150/mo, or ~$25/mo billed yearly | Subscription | Varies | Web, desktop |
+| [InterviewWin](https://www.interviewwin.live/) | 5 min free monthly, [₹199 / 20 min, ₹499 / 60 min, ₹999 / 150 min](https://www.interviewwin.live/plans) (checked 24 Dec 2026) | One-time packs | Not stated | Windows, Mac, browser |
 | [LockedIn AI](https://www.lockedinai.com) | ~$55–70/mo before promo codes | Subscription | Not stated | Desktop, web |
 | [Verve AI](https://www.vervecopilot.com) | $44.99/mo (Pro $84.99/mo) | Subscription | Not stated | Web, desktop |
 | [Interview Coder](https://www.interviewcoder.co) | $299/mo or $799 lifetime | Subscription | Yes | Mac, Windows |
